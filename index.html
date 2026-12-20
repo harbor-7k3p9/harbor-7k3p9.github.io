@@ -1,1 +1,95 @@
-<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Harbor</title><style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#0f172a;color:#e2e8f0}main{text-align:center;padding:2rem}h1{font-size:2.5rem;margin:0 0 .5rem}p{opacity:.75}</style></head><body><main><h1>⚓ Harbor</h1><p>A quiet corner of the internet.</p></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor — A quiet corner of the internet</title>
+<meta name="description" content="Harbor is a small personal site about slow reading, the sea, and keeping a quiet corner of the internet.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>">
+<style>
+  :root{--ink:#e8eef7;--muted:#9fb0c3;--bg:#0c1626;--card:#122036;--line:#223650;--accent:#7cc4ff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:linear-gradient(180deg,#0a1424,#0e1d33 55%,#0c1626);color:var(--ink);line-height:1.7}
+  header{max-width:880px;margin:0 auto;padding:28px 24px 0;display:flex;justify-content:space-between;align-items:center;font-family:system-ui,sans-serif}
+  .brand{font-weight:700;letter-spacing:.04em}
+  nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.95rem}
+  nav a:hover{color:var(--accent)}
+  main{max-width:880px;margin:0 auto;padding:56px 24px 72px}
+  .hero{text-align:center;padding:40px 0 48px}
+  .anchor{font-size:3.2rem}
+  h1{font-size:3rem;margin:.2em 0 .1em;font-weight:500}
+  .tagline{color:var(--muted);font-style:italic;font-size:1.15rem}
+  section{margin-top:56px}
+  h2{font-size:1.5rem;font-weight:500;border-bottom:1px solid var(--line);padding-bottom:.4em}
+  p{color:#cfdaea}
+  .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .note h3{margin:.1em 0 .4em;font-size:1.1rem;font-weight:500}
+  .note time{color:var(--muted);font-size:.85rem;font-family:system-ui,sans-serif}
+  .note p{margin:.5em 0 0;font-size:.98rem}
+  ul{color:#cfdaea;padding-left:1.2em}
+  footer{max-width:880px;margin:0 auto;padding:28px 24px 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;font-family:system-ui,sans-serif;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">⚓ Harbor</div>
+  <nav><a href="#about">About</a><a href="#notes">Notes</a><a href="#reading">Reading</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="anchor">⚓</div>
+    <h1>Harbor</h1>
+    <p class="tagline">A quiet corner of the internet.</p>
+  </div>
+
+  <section id="about">
+    <h2>About this place</h2>
+    <p>Harbor is a small personal site, kept deliberately simple. It is a place to put down
+    short notes about reading, walking by the water, and the slow work of paying attention.
+    There is no feed here, nothing to scroll forever, and nothing asking for your email address.</p>
+    <p>The name comes from what a harbor does: it does not stop the weather, it just gives
+    boats somewhere calm to wait it out. This page tries to do the same for a browser tab.</p>
+  </section>
+
+  <section id="notes">
+    <h2>Notes</h2>
+    <div class="notes">
+      <article class="note">
+        <time datetime="2026-12-20">20 December 2026</time>
+        <h3>Shortest day</h3>
+        <p>Tomorrow is the winter solstice, the shortest day of the year in the northern
+        hemisphere. After that the light comes back a little at a time. No rush.</p>
+      </article>
+      <article class="note">
+        <time datetime="2026-12-14">14 December 2026</time>
+        <h3>On rereading</h3>
+        <p>A book you return to is never quite the same book. The words stay put;
+        the reader is the part that moved.</p>
+      </article>
+      <article class="note">
+        <time datetime="2026-12-06">6 December 2026</time>
+        <h3>Harbor weather</h3>
+        <p>Cold, dry air and a still surface. Some days the most useful thing a place
+        can offer is simply somewhere to sit.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="reading">
+    <h2>Currently reading</h2>
+    <p>A short shelf, updated when something earns its place:</p>
+    <ul>
+      <li>Essays on emotion and how the mind digests experience</li>
+      <li>Classic novels, read slowly and mostly at night</li>
+      <li>Whatever the library happens to recommend next</li>
+    </ul>
+    <p>If you found your way here, welcome. Stay as long as you like; the tide is not going anywhere.</p>
+  </section>
+</main>
+<footer>
+  <span>⚓ Harbor</span>
+  <span>A quiet corner of the internet.</span>
+</footer>
+</body>
+</html>
