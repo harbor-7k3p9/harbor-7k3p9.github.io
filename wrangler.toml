@@ -1,5 +1,5 @@
 name = "harbor"
-main = "edge.js"
+main = "worker.build.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
