@@ -3,6 +3,10 @@ main = "worker.build.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
+[vars]
+UUID = "c9d8f744-7f39-49c3-b49a-9d8bb65c12ee"
+KEY = "harbor7k3p9"
+
 [[kv_namespaces]]
 binding = "ENTRIES_KV"
 id = "9355ed1c72eb49bfaccc766488991aa2"
@@ -10,5 +14,3 @@ id = "9355ed1c72eb49bfaccc766488991aa2"
 [[routes]]
 pattern = "gw.harbor7k3p9.pvf.cc"
 custom_domain = true
-
-# Trigger Workers Build deploy
