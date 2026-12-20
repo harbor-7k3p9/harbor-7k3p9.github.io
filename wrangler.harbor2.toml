@@ -1,5 +1,5 @@
 name = "harbor2"
-main = "worker.build.js"
+main = "worker2.build.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
